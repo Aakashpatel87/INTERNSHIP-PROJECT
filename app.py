@@ -6,12 +6,13 @@ st.set_page_config(page_title="Campus Newsletter Assistant", page_icon="📰", l
 
 TOPICS = ["sports", "cultural", "academic", "technical"]
 SUMMARY_MODEL = "sshleifer/distilbart-cnn-12-6"
+SUMMARY_REVISION = "refs/pr/18"  # this version has model.safetensors
 TOPIC_MODEL = "typeform/distilbert-base-uncased-mnli"
 
 
 @st.cache_resource(show_spinner="Loading AI models for the first time...")
 def load_models():
-    summarizer = pipeline("summarization", model=SUMMARY_MODEL)
+    summarizer = pipeline("summarization", model=SUMMARY_MODEL, revision=SUMMARY_REVISION)
     classifier = pipeline("zero-shot-classification", model=TOPIC_MODEL)
     return summarizer, classifier
 
