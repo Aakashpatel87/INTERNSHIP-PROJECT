@@ -45,7 +45,7 @@ The first run downloads the pretrained models, so it needs an internet connectio
 `data/newsletter_reports.csv` contains 12 fictional event reports. Each row has an ID, title, expected topic and report text. The reports are examples for classroom testing, not real news.
 
 ## Models
-- Summarisation: `sshleifer/distilbart-cnn-12-6`
+- Summarisation: `google/flan-t5-small`
 - Zero-shot topic classification: `facebook/bart-large-mnli`
 
 These are pretrained models; this project does not train a transformer from scratch.
