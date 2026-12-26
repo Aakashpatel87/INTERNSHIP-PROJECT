@@ -15,7 +15,6 @@ SUMMARY_MODEL = "sshleifer/distilbart-cnn-12-6"
 SUMMARY_REVISION = "refs/pr/18"
 TOPIC_MODEL = "typeform/distilbert-base-uncased-mnli"
 
-# custom styles
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
