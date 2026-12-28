@@ -5,7 +5,7 @@ from transformers import pipeline
 
 st.set_page_config(
     page_title="Campus Newsletter Assistant",
-    page_icon="📰",
+    page_icon="\U0001f4f0",
     layout="wide",
     initial_sidebar_state="collapsed"
 )
